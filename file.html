@@ -4,16 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HTML Basic Tags Demo</title>
-
-<link rel="stylesheet" href="style2.css">
-
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
 <h1>HTML Basic Tags Demonstration</h1>
 <p>Example using common HTML elements</p>
-<p id="datetime"></p>
 </header>
 
 <nav>
@@ -29,7 +26,6 @@
 
 <section id="text">
 <h2>Text Formatting</h2>
-
 <p>This is a <b>bold</b> text.</p>
 <p>This is an <i>italic</i> text.</p>
 <p>This is an <u>underlined</u> text.</p>
@@ -37,17 +33,12 @@
 <p>This is <strong>important</strong> text.</p>
 <p>This is <em>emphasized</em> text.</p>
 <p>H<sub>2</sub>O and X<sup>2</sup></p>
-
 <hr>
-
 </section>
 
 <section id="list">
-
 <h2>Lists</h2>
-
 <h3>Ordered List</h3>
-
 <ol>
 <li>HTML</li>
 <li>CSS</li>
@@ -55,79 +46,56 @@
 </ol>
 
 <h3>Unordered List</h3>
-
 <ul>
 <li>Apple</li>
 <li>Mango</li>
 <li>Orange</li>
 </ul>
-
 </section>
 
 <section>
-
 <h2>Image</h2>
-
 <img src="C:\Users\charishma\OneDrive\图片\Screenshots\Screenshot 2025-01-05 212336.png" alt="Sample Image">
-
 </section>
 
 <section id="audio">
-
 <h2>Audio Example</h2>
-
 <audio controls>
 <source src="C:\Users\charishma\Downloads\Eenie Meenie - Justin bieber - English.mp3" type="audio/mpeg">
-Your browser does not support the audio element.
 </audio>
-
 </section>
 
 <section id="video">
-
 <h2>Video Example</h2>
-
-<video controls width="500">
+<video width="500" controls>
 <source src="C:\Users\charishma\OneDrive\图片\VID_20260616_023115_181.mp4" type="video/mp4">
-Your browser does not support the video element.
 </video>
-
 </section>
 
 <section id="table">
-
 <h2>Table Example</h2>
-
 <table>
-
 <tr>
 <th>ID</th>
 <th>Name</th>
 <th>Course</th>
 </tr>
-
 <tr>
 <td>101</td>
 <td>John</td>
 <td>HTML</td>
 </tr>
-
 <tr>
 <td>102</td>
 <td>Emma</td>
 <td>CSS</td>
 </tr>
-
 </table>
-
 </section>
 
 <section id="form">
-
 <h2>Registration Form</h2>
-
-<form id="myForm">
-
+<form>
 <label>Full Name</label>
 <input type="text" placeholder="Enter your name" required>
 
@@ -141,7 +109,6 @@ Your browser does not support the video element.
 <input type="date">
 
 <label>Gender</label>
-
 <select>
 <option>Male</option>
 <option>Female</option>
@@ -149,29 +116,14 @@ Your browser does not support the video element.
 </select>
 
 <label>Password</label>
-
-<input
-type="password"
-id="password"
-required
-placeholder="Enter password">
+<input type="password" required pattern="^(?=(?:.*[A-Z]){2})(?=(?:.*[a-z]){8})(?=(?:.*\d){2})(?=(?:.*[^A-Za-z0-9]){1}).+$">
 
 <small class="highlight">
-Password must contain:
-2 uppercase letters,
-8 lowercase letters,
-2 numbers,
-and 1 special character.
+Must contain 2 uppercase letters,8 lowercase letters,2 numbers,and 1 special character.
 </small>
 
 <label>Address</label>
-
-<textarea
-id="address"
-rows="4"
-placeholder="Enter address"></textarea>
-
-<p id="count">Characters: 0</p>
+<textarea rows="4"></textarea>
 
 <label>
 <input type="checkbox" required>
@@ -179,9 +131,7 @@ I agree to the terms and conditions
 </label>
 
 <button type="submit">Submit</button>
-
 </form>
-
 </section>
 
 </main>
@@ -189,8 +139,6 @@ I agree to the terms and conditions
 <footer>
 <p>&copy; 2026 HTML Demo Page</p>
 </footer>
-
-<script src="script.js"></script>
 
 </body>
 </html>
